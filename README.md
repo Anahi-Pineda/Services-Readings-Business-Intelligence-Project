@@ -178,11 +178,3 @@ The dashboard will be built after defining the questions and metrics that are ac
 ## Project Goal
 
 The main goal of this project is not only to create a Power BI dashboard, but to practice the process of going from raw data to meaningful questions, analysis, and insights.
-
-# Data
-
-The dataset used for this project is synthetic and was created specifically for portfolio purposes.
-
-The source data was organized into separate sheets for each service and transformed in Power Query before being loaded into the final data model.
-
-The Excel source file is not included in this repository.
